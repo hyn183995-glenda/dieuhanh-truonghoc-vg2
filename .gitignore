@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*
+!.env.example
+data/*.csv
+!data/staff.template.csv
+credentials-OUT.csv
+backups
